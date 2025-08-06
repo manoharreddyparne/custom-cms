@@ -1,0 +1,22 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Django
+backend/db.sqlite3
+backend/media/
+
+# Node
+frontend/admin-panel/node_modules
+frontend/admin-panel/.next
+frontend/admin-panel/out
+
+# Docker
+*.log
+*.pid
+
+# Environment files
+backend/.env
+.env
+
